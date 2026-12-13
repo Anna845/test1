@@ -31,7 +31,7 @@ const App: React.FC = () => {
   const navigate = useNavigate();
   const [user, setUser] = useState<TelegramUser | null>(null);
   const [authError, setAuthError] = useState<string | null>(null);
-  const [onboardingStep, setOnboardingStep] = useState<1 | 2 | 3>(1);
+  const [, setOnboardingStep] = useState<1 | 2 | 3>(1);
   const [payload, setPayload] = useState<OnboardingPayload>(EMPTY_PAYLOAD);
   const [loading, setLoading] = useState(true);
 
