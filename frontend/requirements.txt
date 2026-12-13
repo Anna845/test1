@@ -1,0 +1,17 @@
+# Backend-зависимости для MotivUp
+# Установка: pip install -r requirements.txt
+
+# FastAPI и веб-сервер
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+
+# Работа с БД
+sqlalchemy==2.0.35
+python-dotenv==1.0.1
+
+# Pydantic для валидации данных
+pydantic==2.9.2
+
+# Для SQLite (встроен в Python, но явно указываем для документации)
+# Для PostgreSQL в production раскомментируйте:
+# psycopg2-binary==2.9.9
